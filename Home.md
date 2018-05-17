@@ -81,7 +81,7 @@ Options:
   -n, --name  Use vm name instead of index
   --help      Show this message and exit.
 ```
-### snaps
+### snaps / status
 ```
 hypy snaps --help
 Usage: hypy.py snaps [OPTIONS] IDENT
