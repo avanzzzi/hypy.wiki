@@ -7,13 +7,14 @@ If your cache is older than the duration specified in sync_interval, a new cache
 To force an cache update use the sync parameter.
 ```
 hypy list --help
-Usage: hypy.py list [OPTIONS]
+Usage: hypy list [OPTIONS]
 
   List virtual machines and its indexes
 
 Options:
   -s, --sync       Syncronize with server updating local cache
   -n, --name TEXT  Filter virtual machines by name
+  -r, --rem        Remove old cache before sync
   --help           Show this message and exit.
 ```
 
